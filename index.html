@@ -7,7 +7,7 @@
       name="description"
       content="PCSupport.art: persönliche PC- und Technikunterstützung von Gian. Hilfe bei Windows, Linux, Hardware, Gaming-PCs, WLAN und mehr."
     >
-    <meta name="theme-color" content="#111b25">
+    <meta name="theme-color" content="#070b12">
     <link rel="canonical" href="https://pcsupport.art/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="TechSupport | PCSupport.art">
@@ -15,6 +15,7 @@
     <title>TechSupport | PCSupport.art – PC-Hilfe, die verständlich bleibt</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
   </head>
   <body>
     <a class="skip-link" href="#inhalt">Direkt zum Inhalt</a>
@@ -22,7 +23,7 @@
     <header class="site-header">
       <nav class="nav container" aria-label="Hauptnavigation">
         <a class="brand" href="#start" aria-label="TechSupport – zur Startseite">
-          <span class="brand-mark" aria-hidden="true">T</span>
+          <img class="brand-mark" src="assets/icons/logo.svg" alt="" width="42" height="42">
           <span>Tech<span class="brand-accent">Support</span></span>
         </a>
 
@@ -73,7 +74,7 @@
 
           <figure class="hero-photo reveal">
             <img
-              src="hero-photo.jpg"
+              src="assets/images/hero-photo.jpg"
               alt="Eine Person zeigt einer anderen etwas auf einem Laptopbildschirm."
               fetchpriority="high"
               width="1400"
@@ -96,43 +97,43 @@
           </div>
           <div class="service-grid">
             <a class="service-card reveal" href="services.html#windows">
-              <span class="service-symbol" aria-hidden="true">01</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1v7H3zM13 4l8-1v8h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg>
               <h3>Windows-Hilfe</h3>
               <p>Fehlersuche bei Updates, Startproblemen, Einstellungen und alltäglichen Windows-Fragen.</p>
               <span class="card-link">Windows-Support <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#linux">
-              <span class="service-symbol" aria-hidden="true">02</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9l3 3-3 3M13 15h4"/></svg>
               <h3>Linux: Arch & Ubuntu</h3>
               <p>Unterstützung bei Installation, Updates, Paketen, Treibern und typischen Linux-Fragen.</p>
               <span class="card-link">Linux-Support <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#hardware">
-              <span class="service-symbol" aria-hidden="true">03</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>
               <h3>PC-Hardware</h3>
               <p>Komponenten einordnen, Symptome eingrenzen und beim PC-Zusammenbau Orientierung finden.</p>
               <span class="card-link">Hardware-Hilfe <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#gaming">
-              <span class="service-symbol" aria-hidden="true">04</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a5 5 0 014 8c-2 3-4-1-5-1H8c-1 0-3 4-5 1a5 5 0 014-8zM7 11v3M5.500 12.500h3M16 12h.1"/></svg>
               <h3>Gaming-PC optimieren</h3>
               <p>Leistung, Temperaturen und Einstellungen prüfen – ohne unrealistische FPS-Versprechen.</p>
               <span class="card-link">Gaming-PC-Hilfe <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#netzwerk">
-              <span class="service-symbol" aria-hidden="true">05</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0118 0M6 13a9 9 0 0112 0M9.500 16.500a4 4 0 015 0M12 20h.1"/></svg>
               <h3>WLAN & Netzwerk</h3>
               <p>Verbindungsprobleme systematisch eingrenzen und Router- oder WLAN-Fragen klären.</p>
               <span class="card-link">Netzwerk-Hilfe <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#software">
-              <span class="service-symbol" aria-hidden="true">06</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11M8 10l4 4 4-4M4 17v3h16v-3"/></svg>
               <h3>Software & Einrichtung</h3>
               <p>Hilfe beim Installieren und Einrichten von Programmen und bei allgemeinen Technikfragen.</p>
               <span class="card-link">Alle Leistungen <span aria-hidden="true">↗</span></span>
             </a>
             <a class="service-card reveal" href="services.html#allgemein">
-              <span class="service-symbol" aria-hidden="true">07</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 115 2c-1.500 1-2 1.500-2 3M12 18h.1"/></svg>
               <h3>Allgemeine Technikfragen</h3>
               <p>Wenn deine Frage nicht in eine Kategorie passt, klären wir gemeinsam einen sinnvollen nächsten Schritt.</p>
               <span class="card-link">Frage stellen <span aria-hidden="true">↗</span></span>
@@ -208,17 +209,17 @@
           </div>
           <div class="guide-preview-grid">
             <a class="guide-preview reveal" href="wissen.html#network-basics">
-              <span class="guide-category">Netzwerk</span>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0118 0M6 13a9 9 0 0112 0M9.500 16.500a4 4 0 015 0M12 20h.1"/></svg>Netzwerk</span>
               <h3>WLAN langsam oder instabil? So grenzt du es ein</h3>
               <span class="card-link">Anleitung lesen <span aria-hidden="true">↗</span></span>
             </a>
             <a class="guide-preview reveal" href="wissen.html#windows-update">
-              <span class="guide-category">Windows</span>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1v7H3zM13 4l8-1v8h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg>Windows</span>
               <h3>Windows-Update hängt: sichere erste Schritte</h3>
               <span class="card-link">Anleitung lesen <span aria-hidden="true">↗</span></span>
             </a>
             <a class="guide-preview reveal" href="wissen.html#linux-updates">
-              <span class="guide-category">Linux</span>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9l3 3-3 3M13 15h4"/></svg>Linux</span>
               <h3>Systemupdates unter Ubuntu und Arch Linux</h3>
               <span class="card-link">Anleitung lesen <span aria-hidden="true">↗</span></span>
             </a>
@@ -231,7 +232,7 @@
         <div class="container about-layout">
           <figure class="about-photo reveal">
             <img
-              src="support-photo.jpg"
+              src="assets/images/support-photo.jpg"
               alt="Drei Menschen arbeiten gemeinsam an einem Laptop."
               loading="lazy"
               width="1000"
@@ -347,12 +348,12 @@
     <footer class="footer">
       <div class="container footer-inner">
         <a class="brand footer-brand" href="#start">
-          <span class="brand-mark" aria-hidden="true">T</span>
+          <img class="brand-mark" src="assets/icons/logo.svg" alt="" width="42" height="42">
           <span>Tech<span class="brand-accent">Support</span></span>
         </a>
         <p>Dein Ansprechpartner rund um Technik.</p>
         <a class="footer-top" href="#start">Zurück nach oben ↑</a>
-        <div class="footer-links">
+        <nav class="footer-links" aria-label="Footer-Navigation"><a href="#start">Startseite</a><a href="#leistungen">Leistungen</a><a href="#wissen">Wissen</a><a href="#ueber-mich">Über mich</a><a href="#faq">FAQ</a><a href="kontakt.html">Support</a></nav><div class="footer-links"><a href="tel:+41762978475">+41 76 297 84 75</a><a href="mailto:abceww@proton.me">abceww@proton.me</a></div><div class="footer-links">
           <a href="rechtliches.html">Impressum & Datenschutz</a>
           <a href="kontakt.html">Kontakt</a>
         </div>

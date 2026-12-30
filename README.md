@@ -2,6 +2,15 @@
 
 Eine responsive, statische Mehrseiten-Website für TechSupport auf **pcsupport.art**. Sie verwendet HTML, CSS und JavaScript ohne Build-Schritt oder zusätzliche Bibliotheken.
 
+## Schnell auf GitHub hochladen
+
+1. ZIP entpacken und den Ordner `techsupport` öffnen.
+2. Im Repository **Add file → Upload files** wählen und den **Inhalt** des Ordners (nicht den Ordner selbst) hineinziehen, dann **Commit changes**. `index.html` muss im Stammverzeichnis liegen.
+3. Alte, nun verschobene Dateien im Stammverzeichnis (`hero-photo.jpg`, `support-photo.jpg`) können gelöscht werden.
+4. **Settings → Pages → Deploy from a branch**, Branch `main`, Ordner `/ (root)`.
+
+Hinweis: Die Datei `CNAME` leitet auf `pcsupport.art`. Zum Testen unter `username.github.io/repository/` in einem zweiten Repository `CNAME` weglassen.
+
 ## Projektdateien
 
 - `index.html` – Startseite
@@ -13,7 +22,7 @@ Eine responsive, statische Mehrseiten-Website für TechSupport auf **pcsupport.a
 - `rechtliches.html` – Impressum und Datenschutzhinweise
 - `404.html` – Fehlerseite für statische Hosts wie GitHub Pages
 - `styles.css`, `script.js` – Gestaltung und Interaktionen
-- `hero-photo.jpg`, `support-photo.jpg` – lokal eingebundene Bilder
+- `assets/images/hero-photo.jpg`, `assets/images/support-photo.jpg` – lokal eingebundene Bilder
 - `robots.txt`, `sitemap.xml`, `CNAME` – Suchmaschinen- und Domainkonfiguration
 
 ## Lokal in Visual Studio Code öffnen

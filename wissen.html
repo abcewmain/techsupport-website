@@ -4,18 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Durchsuchbare PC-Anleitungen zu Windows, Linux, Netzwerk, Hardware, PC-Bau und Sicherheit.">
-    <meta name="theme-color" content="#111b25">
+    <meta name="theme-color" content="#070b12">
     <link rel="canonical" href="https://pcsupport.art/wissen.html">
     <title>Wissensbereich & Anleitungen | TechSupport · PCSupport.art</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
   </head>
   <body>
     <a class="skip-link" href="#inhalt">Direkt zum Inhalt</a>
     <header class="site-header"><nav class="nav container" aria-label="Hauptnavigation">
-      <a class="brand" href="index.html" aria-label="TechSupport – Startseite"><span class="brand-mark" aria-hidden="true">T</span><span>Tech<span class="brand-accent">Support</span></span></a>
+      <a class="brand" href="index.html" aria-label="TechSupport – Startseite"><img class="brand-mark" src="assets/icons/logo.svg" alt="" width="42" height="42"><span>Tech<span class="brand-accent">Support</span></span></a>
       <button class="nav-toggle" type="button" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
-      <div class="nav-links" id="nav-links"><a class="nav-link" href="services.html">Leistungen</a><a class="nav-link active" href="wissen.html" aria-current="page">Wissen</a><a class="nav-link" href="about.html">Über mich</a><a class="nav-link" href="faq.html">FAQ</a><a class="nav-cta" href="kontakt.html">Support anfragen <span aria-hidden="true">↗</span></a></div>
+      <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="index.html">Startseite</a><a class="nav-link" href="services.html">Leistungen</a><a class="nav-link active" href="wissen.html" aria-current="page">Wissen</a><a class="nav-link" href="about.html">Über mich</a><a class="nav-link" href="faq.html">FAQ</a><a class="nav-cta" href="kontakt.html">Support anfragen <span aria-hidden="true">↗</span></a></div>
     </nav></header>
     <main id="inhalt">
       <section class="page-hero page-hero-compact"><div class="container"><p class="eyebrow"><span class="eyebrow-line"></span> Wissensbereich</p><h1>Schritt für Schritt<br><span>besser verstehen.</span></h1><p>Durchsuche praktische Anleitungen zu PC, Betriebssystem, Netzwerk und Sicherheit. Die Hinweise sind allgemeine Orientierung, keine Ferndiagnose.</p></div></section>
@@ -36,15 +38,15 @@
 
           <div class="guide-grid" id="guide-list">
             <article class="guide-card" id="windows-update" data-category="windows" data-search="windows update hängt aktualisierung neustart problem fehlerbehebung">
-              <span class="guide-category">Windows</span><h2>Windows-Update hängt: sichere erste Schritte</h2><p>Prüfe zuerst die einfachen Ursachen, bevor du Änderungen am System vornimmst.</p>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1v7H3zM13 4l8-1v8h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg>Windows</span><h2>Windows-Update hängt: sichere erste Schritte</h2><p>Prüfe zuerst die einfachen Ursachen, bevor du Änderungen am System vornimmst.</p>
               <details class="guide-details"><summary>Anleitung anzeigen</summary><ol><li>Speichere offene Dateien und starte den PC einmal neu.</li><li>Prüfe, ob eine stabile Internetverbindung besteht und genügend Speicherplatz frei ist.</li><li>Öffne <strong>Einstellungen → Windows Update</strong> und notiere dir einen angezeigten Fehlercode.</li><li>Installiere nur Updates, die Windows selbst über die Einstellungen anbietet. Vermeide unbekannte „Updater“ von Drittseiten.</li><li>Bleibt das Problem bestehen, halte Fehlercode und Zeitpunkt für eine Supportanfrage fest.</li></ol><p class="guide-caution">Systemordner nicht manuell löschen und keine Reparaturbefehle aus unbekannten Anleitungen ungeprüft ausführen.</p></details>
             </article>
             <article class="guide-card" id="linux-updates" data-category="linux" data-search="linux ubuntu arch linux updates aktualisieren pacman apt paketmanager">
-              <span class="guide-category">Linux · Ubuntu & Arch</span><h2>Systemupdates unter Ubuntu und Arch Linux</h2><p>Aktualisiere das ganze System mit dem Paketmanager deiner Distribution.</p>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9l3 3-3 3M13 15h4"/></svg>Linux · Ubuntu & Arch</span><h2>Systemupdates unter Ubuntu und Arch Linux</h2><p>Aktualisiere das ganze System mit dem Paketmanager deiner Distribution.</p>
               <details class="guide-details"><summary>Anleitung anzeigen</summary><ol><li>Schliesse deine Arbeit und sichere wichtige Daten. Lies vor dem Bestätigen, welche Pakete geändert oder entfernt werden.</li><li>Ubuntu: Terminal öffnen und <code>sudo apt update</code> ausführen. Danach <code>sudo apt upgrade</code> starten und die vorgeschlagenen Änderungen prüfen.</li><li>Arch Linux: <code>sudo pacman -Syu</code> verwenden. Arch Linux sollte als vollständiges System aktualisiert werden.</li><li>Stelle sicher, dass Strom und Netzwerk verfügbar sind. Schalte den Computer während eines Systemupdates nicht aus.</li><li>Wenn etwas unerwartet entfernt werden soll oder ein Fehler erscheint, brich ab und sichere die genaue Meldung.</li></ol><p class="guide-caution">Unter Arch keine Paketdatenbank-Aktualisierung ohne gleichzeitiges Systemupgrade erzwingen: partielle Upgrades werden nicht unterstützt.</p></details>
             </article>
             <article class="guide-card" id="network-basics" data-category="network" data-search="wlan wifi langsam verbindung router netzwerk internet instabil">
-              <span class="guide-category">Netzwerk</span><h2>WLAN langsam oder instabil? So grenzt du es ein</h2><p>Vergleiche, ob das Problem ein einzelnes Gerät oder das ganze Netzwerk betrifft.</p>
+              <span class="guide-category"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a14 14 0 0118 0M6 13a9 9 0 0112 0M9.500 16.500a4 4 0 015 0M12 20h.1"/></svg>Netzwerk</span><h2>WLAN langsam oder instabil? So grenzt du es ein</h2><p>Vergleiche, ob das Problem ein einzelnes Gerät oder das ganze Netzwerk betrifft.</p>
               <details class="guide-details"><summary>Anleitung anzeigen</summary><ol><li>Prüfe, ob andere Geräte im selben WLAN ebenfalls betroffen sind.</li><li>Teste, ob das Problem in der Nähe des Routers weiterhin auftritt.</li><li>Starte Router und betroffenes Gerät kontrolliert neu; warte, bis die Verbindung wieder aufgebaut ist.</li><li>Wenn möglich, vergleiche WLAN mit einer kabelgebundenen Verbindung.</li><li>Notiere betroffene Geräte, ungefähre Uhrzeiten und Fehlermeldungen, bevor du Router-Einstellungen änderst.</li></ol><p class="guide-caution">Setze den Router nicht vorschnell auf Werkseinstellungen zurück. Das kann Zugangsdaten und individuelle Einstellungen löschen.</p></details>
             </article>
             <article class="guide-card" id="pc-check" data-category="hardware" data-search="hardware pc komponenten pc bau zusammenbau ram strom kabel boot">
@@ -73,6 +75,6 @@
         </div>
       </section>
     </main>
-    <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tech<span class="brand-accent">Support</span></span></a><p>Technik verständlich. Hilfe persönlich.</p><div class="footer-links"><a href="rechtliches.html">Impressum & Datenschutz</a><a href="kontakt.html">Kontakt</a></div></div></footer>
+    <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt="" width="42" height="42"><span>Tech<span class="brand-accent">Support</span></span></a><p>Technik verständlich. Hilfe persönlich.</p><nav class="footer-links" aria-label="Footer-Navigation"><a href="index.html">Startseite</a><a href="services.html">Leistungen</a><a href="wissen.html">Wissen</a><a href="about.html">Über mich</a><a href="faq.html">FAQ</a><a href="kontakt.html">Support</a></nav><div class="footer-links"><a href="tel:+41762978475">+41 76 297 84 75</a><a href="mailto:abceww@proton.me">abceww@proton.me</a></div><div class="footer-links"><a href="rechtliches.html">Impressum & Datenschutz</a><a href="kontakt.html">Kontakt</a></div></div></footer>
   </body>
 </html>
